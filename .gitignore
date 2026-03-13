@@ -1,6 +1,10 @@
 .agent/
 .agents/
+docs
 EERORS.md
+GEMINI.md
+video_analysis_plan.md
+README.md
 
 
 video-to-prompt/node_modules/
