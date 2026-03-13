@@ -1,0 +1,8 @@
+.agent/
+.agents/
+EERORS.md
+
+
+video-to-prompt/node_modules/
+video-to-prompt/output/
+video-to-prompt/.env
